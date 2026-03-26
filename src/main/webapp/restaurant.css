@@ -1,0 +1,183 @@
+/* Variables are now inherited from theme.css */
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-deep);
+}
+
+header {
+    background-color: var(--card-bg);
+    backdrop-filter: blur(15px);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: var(--shadow-soft);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid var(--border-color);
+}
+
+header .brand-title {
+    font-size: 2.2rem;
+    margin: 0;
+    color: var(--primary-red);
+}
+
+header .brand-title span {
+    color: var(--accent-blue);
+}
+
+header .serach-bar {
+    flex: 1;
+    max-width: 500px;
+    margin: 0 30px;
+    background: var(--bg-main);
+    border: 1px solid var(--border-color);
+    border-radius: 50px;
+    display: flex;
+    padding: 8px 20px;
+}
+
+.search-input-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex: 1;
+}
+
+.search-input-group:first-child {
+    border-right: 1px solid var(--border-color);
+    padding-right: 15px;
+}
+
+.search-input-group input {
+    border: none;
+    background: transparent;
+    outline: none;
+    color: var(--text-deep);
+    width: 100%;
+    font-family: var(--font-body);
+}
+
+header nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--text-deep);
+    font-weight: 600;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: var(--primary-red);
+}
+
+main {
+    padding: 40px 5%;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 30px;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.restaurant-card {
+    background: var(--card-bg);
+    border-radius: var(--border-radius-lg);
+    overflow: hidden;
+    box-shadow: var(--shadow-soft);
+    transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+    border: 1px solid var(--border-color);
+    height: 100%;
+}
+
+.restaurant-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow-bold);
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.restaurant-details {
+    padding: 20px;
+}
+
+.card-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.card-row h2 {
+    font-size: 1.4rem;
+    color: var(--text-deep);
+    margin: 0;
+    font-family: var(--font-heading);
+}
+
+.rating {
+    background: var(--secondary-green);
+    color: #121212;
+    padding: 4px 12px;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 0.85rem;
+}
+
+.address {
+    color: var(--text-light);
+    font-size: 0.9rem;
+    margin-bottom: 12px;
+}
+
+.cuisine {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 700;
+    color: var(--accent-blue);
+    margin-bottom: 10px;
+}
+
+.description {
+    font-size: 0.85rem;
+    color: var(--text-light);
+    line-height: 1.6;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 20px;
+        gap: 15px;
+    }
+    header .serach-bar {
+        margin: 10px 0;
+        width: 100%;
+    }
+    nav {
+        width: 100%;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+

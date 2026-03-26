@@ -1,0 +1,158 @@
+/* Variables inherited from theme.css */
+
+body {
+    background: var(--bg-main);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* Background Decorative Elements */
+.bg-orb {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: -1;
+    pointer-events: none;
+    opacity: 0.15;
+}
+
+.orb-1 { width: 500px; height: 500px; background: var(--primary-red); top: -200px; left: -200px; }
+.orb-2 { width: 400px; height: 400px; background: var(--secondary-green); bottom: -100px; right: -100px; }
+
+/* Desktop Grid */
+.input-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+/* Register Container */
+.register-container {
+    background-color: var(--card-bg);
+    padding: 3.5rem 3rem;
+    border-radius: var(--border-radius-lg);
+    box-shadow: var(--shadow-bold);
+    width: 100%;
+    max-width: 700px; /* Slightly wider than login */
+    backdrop-filter: blur(25px);
+    animation: slideUp 0.8s cubic-bezier(0.23, 1, 0.32, 1);
+    text-align: center;
+    border: 1px solid var(--border-color);
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(50px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.brand-section {
+    margin-bottom: 2.5rem;
+}
+
+.brand-name {
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    margin: 0;
+    color: var(--primary-red);
+}
+
+.register-form h2 {
+    font-size: 1.8rem;
+    color: var(--text-deep);
+    margin-bottom: 5px;
+}
+
+.register-form p {
+    font-size: 0.95rem;
+    color: var(--text-light);
+    margin-bottom: 2.5rem;
+}
+
+/* Helper Class for Grid Consistency */
+.full-width {
+    margin-bottom: 2rem;
+    grid-column: span 1 / -1;
+}
+
+.input-group {
+    text-align: left;
+}
+
+.input-group label {
+    display: block;
+    font-size: 0.85rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+    color: var(--text-deep);
+    letter-spacing: 0.5px;
+}
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+    width: 100%;
+    padding: 14px 20px;
+    border: 2px solid var(--border-color);
+    border-radius: 12px;
+    background: var(--bg-main);
+    color: var(--text-deep);
+    font-size: 1rem;
+    transition: all 0.3s;
+    outline: none;
+    font-family: var(--font-body);
+}
+
+.input-group textarea {
+    height: 100px;
+    resize: none;
+}
+
+.input-group input:focus,
+.input-group textarea:focus,
+.input-group select:focus {
+    border-color: var(--primary-red);
+    box-shadow: 0 0 0 4px rgba(255, 49, 49, 0.1);
+}
+
+.register-btn {
+    width: 100%;
+    max-width: 400px; /* More standard button size */
+    padding: 16px;
+    background: var(--grad-primary);
+    color: #fff;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 800;
+    cursor: pointer;
+    box-shadow: var(--shadow-bold);
+    transition: all 0.3s;
+    margin-bottom: 2rem;
+}
+
+.register-btn:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 15px 35px rgba(255, 49, 49, 0.4);
+}
+
+.login-link {
+    font-size: 1rem;
+    color: var(--text-light);
+}
+
+.login-link a {
+    color: var(--primary-red);
+    font-weight: 800;
+    text-decoration: none;
+}
+
+/* Small Device Adjustments */
+@media (max-width: 480px) {
+    .register-container {
+        padding: 2.5rem 2rem;
+    }
+}

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="theme.css">
+</head>
+<body>
+    <section>
+        
+        <div class="user">
+            <form action="Servel" method="post">
+                <h3>Register</h3>
+            <div class="name input-filled">
+                <span class="icon"></span>
+            <input class="input-box" type="text" placeholder=" " name="name"></input>
+            <label class="label-box" for="name">NAME</label>
+            </div>
+            <div class="email input-filled">
+                <span class="icon"><ion-icon name="mail"></ion-icon></span>
+            <input class="input-box" type="email" required placeholder=" " name="email"></input>
+            <label class="label-box" for="email" >Email</label>
+            </div>
+            <div class="password input-filled">
+                
+                <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+            <input class="input-box" type="password"  placeholder=" " name="password"></input>
+            <label class="label-box" for="password">Password</label>
+            </div>
+            <div class="phone input-filled">
+                <span class="icon"></span>
+            <input class="input-box" type="tel" placeholder=" " name="phoneNumber"></input>
+            <label class="label-box" for="phoneNumber">Phone</label>
+            </div>
+            <div class="role ">
+                <label for="Role">Role</label>
+            <select class="input-box" name="role">
+                <option value="user">user</option>
+                <option value="admin">admin</option>
+                <option value="captain">Captain</option>
+            </select>
+            
+            </div>
+            <div class="submit-btn">
+                <input type="submit" value="Register" class="btn"></input>
+            </div>
+            </form>
+        </div>
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+<script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+    </section>
+
+</body>
+</html>

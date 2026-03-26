@@ -1,0 +1,236 @@
+@charset "UTF-8";
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-deep);
+}
+
+/* --- Header --- */
+header {
+  background-color: var(--card-bg);
+  backdrop-filter: blur(15px);
+  color: var(--text-deep);
+  padding: 1.5rem 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: var(--shadow-soft);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  border-bottom: 1px solid var(--border-color);
+}
+
+header h2.brand-title {
+  margin: 0;
+  font-size: 2.2rem;
+  color: var(--primary-red);
+  font-family: var(--font-heading);
+}
+
+header h2.brand-title span {
+    color: var(--accent-blue);
+}
+
+header .serach-bar {
+  flex: 1;
+  max-width: 500px;
+  margin: 0 30px;
+  background: var(--bg-main);
+  border: 1px solid var(--border-color);
+  border-radius: 50px;
+  display: flex;
+  padding: 8px 20px;
+}
+
+header .serach-bar input {
+    background: transparent;
+    border: none;
+    color: var(--text-deep);
+    width: 100%;
+    outline: none;
+}
+
+header nav {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+header nav a {
+  color: var(--text-deep);
+  font-weight: 600;
+  text-decoration: none;
+  font-size: 0.95rem;
+  transition: color 0.3s;
+}
+
+header nav a:hover {
+  color: var(--primary-red);
+}
+
+/* --- Categories --- */
+.menu-categories {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  padding: 40px 20px;
+  overflow-x: auto;
+}
+
+.category-btn {
+  padding: 10px 28px;
+  border: 1px solid var(--border-color);
+  background: var(--card-bg);
+  color: var(--text-deep);
+  border-radius: 50px;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.category-btn.active,
+.category-btn:hover {
+  background: var(--grad-primary);
+  color: #fff;
+  border-color: transparent;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(255, 49, 49, 0.2);
+}
+
+/* --- Menu Grid --- */
+.menu-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 30px;
+  padding: 20px 5% 80px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.menu-card {
+  background: var(--card-bg);
+  border-radius: var(--border-radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  border: 1px solid var(--border-color);
+  display: flex;
+  flex-direction: column;
+}
+
+.menu-card:hover {
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-bold);
+}
+
+.card-image {
+  height: 220px;
+  position: relative;
+}
+
+.card-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: var(--secondary-green);
+  color: #121212;
+  padding: 6px 14px;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 800;
+}
+
+.card-content {
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 12px;
+}
+
+.item-name {
+  font-family: var(--font-heading);
+  font-size: 1.6rem;
+  color: var(--text-deep);
+  margin: 0;
+}
+
+.item-price {
+  font-weight: 800;
+  color: var(--primary-red);
+  font-size: 1.3rem;
+}
+
+.item-desc {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: auto;
+  padding-top: 20px;
+  border-top: 1px dashed var(--border-color);
+}
+
+.category-tag {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--accent-blue);
+    background: rgba(31, 81, 255, 0.1);
+    padding: 6px 14px;
+    border-radius: 50px;
+}
+
+/* --- App-like Controls --- */
+.zomato-add-btn {
+  background: var(--grad-primary);
+  color: #fff;
+  border-radius: 12px;
+  padding: 5px 15px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  box-shadow: 0 8px 20px rgba(255, 49, 49, 0.2);
+  border: none;
+}
+
+.zomato-add-btn button {
+    background: none;
+    border: none;
+    color: #fff;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.zomato-add-btn .add-text-btn {
+    font-weight: 800;
+    font-size: 1rem;
+    color: #fff;
+}
+
+@media (max-width: 768px) {
+  header { flex-direction: column; padding: 25px; gap: 15px; }
+  header .serach-bar { margin: 10px 0; width: 100%; }
+  .menu-container { grid-template-columns: 1fr; }
+}
+
+

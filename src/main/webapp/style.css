@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+section{
+    background: transparent;
+    display: flex;
+    justify-content: center;
+
+    align-items: center;
+    height: 100vh;
+}
+.user{
+    background-color: transparent;
+    backdrop-filter: blur(70px);
+    border: 0.1em solid rgba(0, 0, 0, 0.925);
+    height: 70vh;
+    width: 28vw;
+    border-radius: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+h3{
+    text-align: center;
+    padding: 1em;
+    color: white;
+}
+.input-filled{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+    border-bottom:2px solid rgb(224, 214, 214) ; 
+    position: relative;
+    margin:15px 0px 10px;
+}
+.input-box{
+    padding: 5px 0;
+    margin: 3.5px 3.5px;
+    width: 70%;
+   
+    content: none;
+    
+   
+
+}
+.input-filled label{
+    position:absolute;
+    top: 50%;
+    left: 8px;
+    transform: translateY(-50%);
+    color: #fffcfc;
+    font-size: 0.8em;
+    transition: .5s;
+    
+}
+.input-filled input{
+   
+    width: 80%;
+    padding:0px 20px 0px 0px;
+    height: 30px;
+   border: none;
+    background-color: transparent;
+    outline: none;
+    color: #f1eded;
+    font-size: 1em;
+    
+}
+.input-filled input:focus ~ label,
+.input-filled input:not(:placeholder-shown) ~ label {
+    top: -6px;
+    font-size: 0.75em;
+}
+.role{
+    
+    border: none;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    
+    
+}
+
+.role label{
+    color: #fffcfc;
+    font-size: 0.8em;
+    margin-right: 5px;
+    margin-top: 5px;
+    font-size: 0.9em;
+}
+
+
+.role select{
+    
+   
+    width: 72%;
+    color: black;
+    margin-right:0px ;
+    padding: 5px 0px;
+    text-align: center;
+}
+.input-filled .icon{
+    position: absolute;
+    right: 10px;
+    color: #fffcfc;
+}
+.submit-btn{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 15px;
+}
+.btn{
+    margin-top:30px ;
+    width: 55%;
+    cursor: pointer;
+    border: 1px solid black;
+    border-radius: 10px;
+    padding: 5px 0;
+    transition:all 0.3s;
+}
+.btn:hover{
+    color: #ffffff;
+    border: rgb(55, 30, 70) 2px solid;
+    background-color: rgb(55, 54, 59);
+}

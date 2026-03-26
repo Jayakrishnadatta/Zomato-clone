@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Yatra+One&family=Tiro+Telugu&family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    /* --- Vibrant 'Neon Andhra' Theme System --- */
+    --primary-red: #FF3131;        /* Chilli Red */
+    --secondary-green: #39FF14;    /* Neon Green */
+    --accent-blue: #1F51FF;        /* Power Blue */
+    --heritage-gold: #FFD700;      /* Gold */
+    
+    /* Light Theme (Default) */
+    --bg-main: #FFFAF0;            /* Floral White / Cream */
+    --text-deep: #1A0D3E;          /* Deep Indigo for text */
+    --text-light: #5B4E82;         /* Muted Lavender */
+    --card-bg: rgba(255, 255, 255, 0.9);
+    --border-color: rgba(0, 0, 0, 0.08);
+    --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.05);
+    --shadow-bold: 0 20px 60px rgba(31, 81, 255, 0.15);
+    
+    --grad-primary: linear-gradient(135deg, #FF3131 0%, #D80000 100%);
+    --grad-blue: linear-gradient(90deg, #1F51FF 0%, #00008B 100%);
+    
+    --font-heading: 'Yatra One', cursive;
+    --font-accent: 'Tiro Telugu', serif;
+    --font-body: 'Poppins', sans-serif;
+    
+    --border-radius-lg: 24px;
+    --border-radius-md: 16px;
+    --border-radius-sm: 12px;
+}
+
+[data-theme="dark"] {
+    /* Dark Theme */
+    --bg-main: #0F0426;            /* Midnight Deep Indigo */
+    --text-deep: #F0E6FF;          /* Off-white Lavendar */
+    --text-light: #A799C7;         /* Muted Violet */
+    --card-bg: rgba(25, 10, 50, 0.85);
+    --border-color: rgba(255, 255, 255, 0.05);
+    --shadow-soft: 0 10px 40px rgba(0, 0, 0, 0.5);
+    --shadow-bold: 0 20px 60px rgba(0, 0, 0, 0.8);
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-deep);
+    font-family: var(--font-body);
+    margin: 0;
+    transition: background-color 0.4s ease, color 0.4s ease;
+    overflow-x: hidden;
+    min-height: 100vh;
+}
+
+/* Background Animated Orbs (The 'Atmosphere') */
+.bg-orb {
+    position: fixed;
+    border-radius: 50%;
+    filter: blur(120px);
+    z-index: -2;
+    pointer-events: none;
+    opacity: 0.15;
+    animation: orbMove 15s infinite alternate ease-in-out;
+}
+
+.orb-1 { width: 500px; height: 500px; background: var(--primary-red); top: -150px; right: -150px; }
+.orb-2 { width: 400px; height: 400px; background: var(--secondary-green); bottom: -150px; left: -150px; animation-delay: -5s; }
+.orb-3 { width: 300px; height: 300px; background: var(--accent-blue); top: 50%; left: 50%; animation-delay: -10s; opacity: 0.1; }
+
+@keyframes orbMove {
+    from { transform: translate(0, 0); }
+    to { transform: translate(40px, -40px) scale(1.1); }
+}
+
+/* Floating Theme Switcher */
+.theme-switcher-btn {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    color: var(--text-deep);
+    font-size: 1.5rem;
+    cursor: pointer;
+    box-shadow: var(--shadow-soft);
+    z-index: 10000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    backdrop-filter: blur(15px);
+    transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.theme-switcher-btn:hover {
+    transform: scale(1.1) rotate(15deg);
+    background: var(--accent-blue);
+    color: #fff;
+}
+
+/* Common Element Styling */
+.brand-title {
+    font-family: var(--font-heading);
+    color: var(--primary-red);
+}
+
+.btn-vibrant {
+    background: var(--grad-primary);
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(255, 49, 49, 0.2);
+    transition: all 0.3s ease;
+}
+
+.btn-vibrant:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 35px rgba(255, 49, 49, 0.4);
+}
+
+
+
