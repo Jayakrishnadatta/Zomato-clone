@@ -65,13 +65,4 @@
     <url-pattern>/register</url-pattern>
   </servlet-mapping>
 
-  <servlet>
-    <servlet-name>Servel</servlet-name>
-    <servlet-class>com.zomato.server.Servel</servlet-class>
-  </servlet>
-
-  <servlet-mapping>
-    <servlet-name>Servel</servlet-name>
-    <url-pattern>/Servel</url-pattern>
-  </servlet-mapping>
-</web-app>
+</web-app>
